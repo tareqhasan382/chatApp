@@ -1,7 +1,8 @@
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
+![App Preview](https://github.com/tareqhasan382/chatApp/blob/f03605cdd503fcc8f9900848b9a6abb482d5a01b/Chat%20%20Mobile%20App.png)
+![App Preview](https://github.com/tareqhasan382/chatApp/blob/f03605cdd503fcc8f9900848b9a6abb482d5a01b/Chat%20%20Mobile%20App%20(1).png)
 ## Get started
 
 1. Install dependencies
