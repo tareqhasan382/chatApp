@@ -22,7 +22,7 @@ export default function Otp() {
 
 const handleConfirm = () => {
   // OTP verify success
-  router.replace('/(tabs)/chats');
+  router.push('/(tabs)/chats');
 };
   return (
     <Container className="bg-white">
