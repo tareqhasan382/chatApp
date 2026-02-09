@@ -1,22 +1,29 @@
 import Container from '@/components/Container';
+import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import {
-    CodeField,
-    Cursor,
-    useBlurOnFulfill,
-    useClearByFocusCell,
+  CodeField,
+  Cursor,
+  useBlurOnFulfill,
+  useClearByFocusCell,
 } from 'react-native-confirmation-code-field';
 import tw from 'twrnc';
 
 const CELL_COUNT = 6;
 
 export default function Otp() {
+  const router = useRouter();
   const [value, setValue] = useState('');
   const ref = useBlurOnFulfill({ value, cellCount: CELL_COUNT });
   const [props, getCellOnLayoutHandler] =
     useClearByFocusCell({ value, setValue });
 
+
+const handleConfirm = () => {
+  // OTP verify success
+  router.replace('/(tabs)/chats');
+};
   return (
     <Container className="bg-white">
       <View style={tw`flex-1 px-4 justify-between`}>
@@ -82,6 +89,7 @@ export default function Otp() {
                 : tw`bg-gray-300`,
               pressed && value.length === CELL_COUNT && tw`opacity-90`,
             ]}
+            onPress={handleConfirm}
           >
             <Text style={tw`text-white text-center text-base font-semibold`}>
               CONFIRM
