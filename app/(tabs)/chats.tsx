@@ -54,12 +54,12 @@ export default function Chats() {
   );
 
   return (
-    <Container className="bg-white mt-5">
+    <Container className="bg-white">
       <View style={tw`flex-1`}>
 
         {/* Header */}
         <View>
-          <View style={tw`px-2 pt-3`}>
+          <View style={tw`px-2`}>
             <Text style={tw`text-xl font-bold text-gray-900`}>Chats</Text>
           </View>
 

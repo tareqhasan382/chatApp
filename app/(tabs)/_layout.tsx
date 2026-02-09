@@ -19,11 +19,11 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="status"
+        name="calls"
         options={{
            title: '',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="time-outline" size={size} color={color} />
+            <Ionicons name="call-outline" size={size} color={color} />
           ),
         }}
       />
