@@ -12,7 +12,7 @@ export default function MissedCalls({ data }: Props) {
   const missed = data.filter((c) => c.type === 'missed');
 
   const renderItem = ({ item }: { item: Call }) => (
-    <Pressable style={tw`flex-row items-center py-3 border-b border-gray-200 px-4`}>
+    <Pressable style={tw`flex-row items-center py-3 border-b border-gray-200 px-2`}>
       <View style={tw`w-12 h-12 bg-gray-300 rounded-full justify-center items-center`}>
         <Text style={tw`text-white font-bold text-lg`}>{item.name.charAt(0)}</Text>
       </View>

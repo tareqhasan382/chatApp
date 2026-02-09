@@ -11,7 +11,7 @@ interface Props {
 
 export default function AllCalls({ data }: Props) {
   const renderItem = ({ item }: { item: Call }) => (
-    <Pressable style={tw`flex-row items-center py-3 border-b border-gray-200 px-4`}>
+    <Pressable style={tw`flex-row items-center py-3 border-b border-gray-200 px-2`}>
       {/* Avatar */}
       <View style={tw`w-12 h-12 bg-gray-300 rounded-full justify-center items-center`}>
         <Text style={tw`text-white font-bold text-lg`}>{item.name.charAt(0)}</Text>
