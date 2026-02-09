@@ -1,10 +1,10 @@
 import Container from '@/components/Container';
 import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
-import { FlatList, Pressable, Text, TextInput, View } from 'react-native';
+import { FlatList, ListRenderItem, Pressable, Text, TextInput, View } from 'react-native';
 import tw from 'twrnc';
 
-import { chats } from '@/assets/data/dummyChats';
+import { ChatItem, chats } from '@/assets/data/dummyChats';
 import { useRouter } from 'expo-router';
 
 export default function Chats() {
@@ -15,9 +15,15 @@ export default function Chats() {
     chat.name.toLowerCase().includes(search.toLowerCase())
   );
 
-  const renderItem = ({ item }: any) => (
+  const renderItem: ListRenderItem<ChatItem> = ({ item }) => (
     <Pressable
-      //onPress={() => router.push('/chat/' + item.id)}
+      onPress={() =>
+        router.push({
+          pathname: '/chats/[id]',
+          params: { id: item.id },
+        })
+      }
+
       style={tw`flex-row items-center py-3 border-b border-gray-200 px-2`}
     >
       {/* Avatar */}

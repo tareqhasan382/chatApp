@@ -1,3 +1,11 @@
+export interface ChatItem {
+  id: string;
+  name: string;
+  message: string;
+  time: string;
+  unread: number;
+}
+
 export const chats = [
   { id: '1', name: 'Alice', message: 'Hey! How are you?', time: '12:45 PM', unread: 2 },
   { id: '2', name: 'Bob', message: 'Let’s meet tomorrow', time: '11:30 AM', unread: 0 },

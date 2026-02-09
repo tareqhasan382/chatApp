@@ -3,16 +3,16 @@ import { Tabs } from 'expo-router';
 export default function TabLayout() {
   return (
     <Tabs
-         screenOptions={{
-        headerShown: false, // ✅ important: remove all headers
+      screenOptions={{
+        headerShown: false,
         tabBarActiveTintColor: '#2563eb',
-       // headerBackVisible: false, // ✅ hide back arrow (iOS specific)
+        tabBarHideOnKeyboard: true,
       }}
     >
       <Tabs.Screen
         name="chats"
         options={{
-           title: '',
+          title: '',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="chatbubble-outline" size={size} color={color} />
           ),
@@ -21,7 +21,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="calls"
         options={{
-           title: '',
+          title: '',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="call-outline" size={size} color={color} />
           ),
@@ -30,7 +30,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="settings"
         options={{
-           title: '',
+          title: '',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="settings-outline" size={size} color={color} />
           ),
